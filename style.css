@@ -1,0 +1,319 @@
+
+/* =================================
+   1. GLOBAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #222222;
+    line-height: 1.7;
+}
+
+/* =================================
+   2. HEADER
+================================= */
+
+header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+    color: white;
+}
+
+header p {
+    font-size: 17px;
+    color: #e0e7ff;
+}
+
+/* =================================
+   3. NAVIGATION
+================================= */
+
+nav {
+    margin-top: 25px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ffffff;
+    color: #172554;
+}
+
+nav a[aria-current="page"] {
+    background-color: #ffffff;
+    color: #172554;
+}
+
+/* =================================
+   4. SKIP NAVIGATION
+================================= */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background: #172554;
+    color: white;
+    padding: 12px 18px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* =================================
+   5. MAIN CONTENT
+================================= */
+
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* =================================
+   6. SECTIONS
+================================= */
+
+section {
+    background: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: #172554;
+    font-size: 26px;
+    margin-bottom: 18px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 8px;
+}
+
+section p {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   7. LISTS
+================================= */
+
+ul {
+    padding-left: 25px;
+}
+
+main ul li {
+    margin-bottom: 8px;
+}
+
+/* =================================
+   8. ARTICLES
+================================= */
+
+article {
+    background: #f4f6fb;
+    padding: 20px;
+    margin-top: 15px;
+    border-left: 4px solid #2563eb;
+    border-radius: 6px;
+}
+
+article h3 {
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+/* =================================
+   9. CONTACT BUTTON
+================================= */
+
+.contact-button {
+    display: inline-block;
+    background: #172554;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.contact-button:hover {
+    background: #2563eb;
+}
+
+/* =================================
+   10. CONTACT FORM
+================================= */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #172554;
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #777777;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 16px;
+    background: #ffffff;
+    color: #222222;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2563eb;
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+small {
+    display: block;
+    margin-top: 6px;
+    color: #444444;
+}
+
+/* =================================
+   11. SUBMIT BUTTON
+================================= */
+
+button {
+    background: #172554;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+/* =================================
+   12. KEYBOARD ACCESSIBILITY
+================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #e99b16;
+    outline-offset: 4px;
+}
+
+main:focus {
+    outline: none;
+}
+
+/* =================================
+   13. FOOTER
+================================= */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* =================================
+   14. RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    input,
+    textarea {
+        font-size: 16px;
+    }
+}
+
+/* =================================
+   END OF STYLESHEET
+================================= */
